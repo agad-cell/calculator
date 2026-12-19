@@ -57,7 +57,7 @@ def calculator():
      else:
         print("Enter a valid operator")
 
-calculator()
+
 
 
     # asking for trying again
