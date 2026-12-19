@@ -1,7 +1,19 @@
 import math
+
+print("WELCOME TO MY CALCULATOR")
+print('''INSTRUCTIONS
+        Enter sqrt for square root
+        Enter + for Addition
+        Enter - for Subtraction
+        Enter * for Multiplication
+        Enter / for Division
+        Enter ^ for Exponentiation
+        Enter % for Modulus
+        Enter percent for Percentage''')
+
 def calculator():
-    input_text = int(input("enter a number "))
-    operation = input('enter a operator ')
+    input_text = int(input("Enter a number "))
+    operation = input('Enter an operator ')
     if operation == 'sqrt':
         if input_text <0:
             print("sqrt not possible")
@@ -11,7 +23,7 @@ def calculator():
     
     # addition
     else: 
-     input_text2 = int(input("enter a second number "))
+     input_text2 = int(input("Enter a second number "))
      if operation == '+':
         result = input_text+input_text2
         print(f"{input_text} + {input_text2} = {result}")
@@ -26,7 +38,7 @@ def calculator():
     # division
      elif operation == '/':
         if input_text2==0:
-            print("can't divide by zero")
+            print("Can't divide by zero")
         result = input_text/input_text2
         print(f"{input_text} ÷ {input_text2} = {result}")
 # exponent
@@ -43,19 +55,19 @@ def calculator():
         result= (input_text/100)*input_text2
         print(f"{input_text}% of {input_text2} = {result}")
      else:
-        print("enter a valid operator")
+        print("Enter a valid operator")
 
 calculator()
 
 
     # asking for trying again
 def checking():
-    checking = input("do u wanna calculate again type Y for yes and N for no")
+    checking = input("do u wanna calculate again type Y for yes and N for no ")
     if checking == "Y":
         calculator()
     elif checking == "N":
-       print("THANKS")
-    else:
-        print("Not the wanted output")
+       print("THANKS FOR SAVING ME")
+    # else:
+    #     print("Not the wanted output")
 
 checking()
