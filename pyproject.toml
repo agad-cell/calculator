@@ -13,4 +13,6 @@ dependencies = [
 ]
 
 [project.scripts]
-projectnamegoeshere = "CALCULATOR:main"
+calculator = "myCalculator.calculator:calculator"
+[tool.hatch.build.targets.wheel]
+packages = ["src/myCalculator"]

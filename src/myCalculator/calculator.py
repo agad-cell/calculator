@@ -62,12 +62,14 @@ calculator()
 
     # asking for trying again
 def checking():
-    checking = input("do u wanna calculate again type Y for yes and N for no ")
-    if checking == "Y":
-        calculator()
-    elif checking == "N":
-       print("THANKS FOR SAVING ME")
-    # else:
-    #     print("Not the wanted output")
+    calculator()
+    while True: 
+        checking = input("do u wanna calculate again type Y for yes and N for no ")
+        if checking == "Y":
+            calculator()
+        elif checking == "N":
+            print("THANKS FOR SAVING ME")
+            break
 
-checking()
+        else:
+            print("Not the wanted Input")
