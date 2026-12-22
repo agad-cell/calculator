@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "CALCULATOR"
+name = "rehan-calculator"
 version = "0.1.0"
 description = "My calculator is a simple interactive command-line calculator built with Python"
 readme = "README.md"
